@@ -9,4 +9,7 @@ Moving static colliders is inefficent. If an object is going to move it should h
 
 If object will be handled by physics engine use non-kinematic rigidbody (e.g. ball). If object will be controlled by apllication it should be marked by    
 
-OnColliderEnter2d
+//Oncollisionenter
+//ontriggerenter
+
+//image collision table
