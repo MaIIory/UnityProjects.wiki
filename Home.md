@@ -10,6 +10,6 @@ Game Development steps:
 6. Create Complete Manu System 
 7. Mock level transitions
 
-=====================================================================
+====================================================
 
 Useful links:
