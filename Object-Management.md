@@ -1,5 +1,10 @@
-To create object dynamically use Initiate(object)
-To dynamicly destroy use Destroy(gameObject)
+* Object Deletion and Creation
+
+Initiate(object)
+Destroy(gameObject)
+
+* Finding references to objects
 
 FindObjectOfType<TypeIAmLookingFor>()
 
+* Moving objects
