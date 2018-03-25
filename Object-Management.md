@@ -8,3 +8,7 @@ Destroy(gameObject)
 FindObjectOfType<TypeIAmLookingFor>()
 
 * Moving objects
+
+
+* Finding components (within one object)
+GetComponent<ComponentType>()
