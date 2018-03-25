@@ -11,4 +11,6 @@ FindObjectOfType<TypeIAmLookingFor>()
 
 
 * Finding components (within one object)
+'''c#
 GetComponent<ComponentType>()
+'''
