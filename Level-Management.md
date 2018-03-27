@@ -1,3 +1,5 @@
+
+```c#
 public class LevelManager : MonoBehaviour {
 
     public void LoadLevel(string levelName)
@@ -22,3 +24,4 @@ public class LevelManager : MonoBehaviour {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
 }
+```
