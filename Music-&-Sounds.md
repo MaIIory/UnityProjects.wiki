@@ -1,5 +1,5 @@
 How to play a sound:
-* Add AudioSource component to an object and can play using embedded 'audio' variable: audio.Play()
+* Add AudioSource component to an object and can play using embedded 'audio' variable: audio.Play() - The problem is that it stops playing when parent object is destroyed. So it isn't useful for object that could be destroyed.
 * use AudioSource.PlayClipAtPoint
 
 
