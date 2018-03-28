@@ -1,6 +1,8 @@
 * Object Deletion and Creation
 
-Initiate(object)
+Instantiate(smoke,gameobject.tranform.position, Quaternion.identity)
+
+
 Destroy(gameObject)
 
 * Finding references to objects
