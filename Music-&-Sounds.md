@@ -6,4 +6,7 @@ How to play a sound:
 How to adjust sound level:
 * Master volume: Edit -> Project Settings -> Audio
 * Component volume: Object prefab -> Audio Source
-* Using code: Add volume parameter in code
+* Using code: Add volume parameter in code:
+```c#
+AudioSource.PlayClipAtPoint(sound, transform.position,0.8f);
+```
